@@ -1,8 +1,8 @@
-# TouchUI Plugin Settings for Official 7" Display...
+# TouchUI Settings for Official 7" Display...
 
 Followed Paul's wiki which made setting up his plugin nice and easy!
 
-"Setup: Boot to Browser - OctoPi or Jessie Lite":https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light)
+[Setup: Boot to Browser - OctoPi or Jessie Lite](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light))
 
 Enable Customization
 
