@@ -48,4 +48,6 @@ height: 110%;
 height: 112%;
 }</code></pre>
 
-Must be an easier solution than this - will update this once I've figured it out...
+Then simply tick the "use local file" box and enter the full path to the file - /home/pi/custom.less
+
+Hoping to find an easier solution than this - will update here if/when I've figured it out...
