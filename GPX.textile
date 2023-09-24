@@ -70,5 +70,5 @@ for %%A in ("%dr%%pa%%fname%.x3g") do set outshortpa=%%~sA
 D:\gpx-2.5.2-win32\gpx -g -p -c D:\gpx-2.5.2-win32\ctc.ini %shortpa% %outshortpa%
 %windir%\explorer %dr%%pa%</code></pre>
 
-I'm using Slic3r so have this entered i the post-processing scripts box (printer settings/output options)
+I'm using Slic3r so have this entered in the post-processing scripts box (printer settings/output options)
 <pre><code>D:\gpx-2.5.2-win32\gpx.bat</code></pre>
